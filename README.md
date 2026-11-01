@@ -1,8 +1,8 @@
 # <a href="https://www.linkedin.com/in/brianashman/">Brian Ashman</a>'s IT, Cyber & SE Project Portfolio 🔐
 
-I build projects across IT, .NET development, and Cybersecurity to solve real problems and grow my skills.
+I build projects across IT, Software Engineering, and Cybersecurity to solve real problems and grow my skill set.
 
-I am currently working on a project called WyrdStack, powered by Asp.Net Web Api and PostgreSQL, with plans for .Net Maui front end and much more ->  https://github.com/brianashman/WyrdStack
+I am currently working on a project called SentinelFIM, which is a cross-platform .NET File Integrity Monitoring Solution ->  https://github.com/brianashman/SentinelFIM
 <!--
 ## ⚠️ Vulnerability Management Projects
 
