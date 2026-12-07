@@ -3,6 +3,7 @@
 I build projects across IT, Software Engineering, and Cybersecurity to solve real problems and grow my skill set.
 
 I am currently working on a project called SentinelFIM, which is a cross-platform .NET File Integrity Monitoring Solution ->  https://github.com/brianashman/SentinelFIM
+
 I am also currently working on a project called SentinelEnv, which is a cross-platform File Environment Generator ->  https://github.com/brianashman/SentinelEnv
 <!--
 ## ⚠️ Vulnerability Management Projects
