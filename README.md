@@ -1,4 +1,4 @@
-# [Brian Ashman](https://www.linkedin.com/in/brianashman/) 🔐
+# [Brian Ashman](https://www.linkedin.com/in/brian-ashman-jr/) 🔐
 
 Software Engineering • Cybersecurity • Systems Programming
 
