@@ -6,7 +6,7 @@ I am currently working on a project called SentinelFIM, which is a cross-platfor
 
 I am also currently working on a project called Vyko, my own DSL Programming Language ->  [https://github.com/brianashman/vyko-lang](https://github.com/brianashman/vyko-lang)
 
-My biggest project and first AI generated project is a custom learning platform generated that uses real machines (optionally) to generate environments to solve real problems and learn new skills -> https://github.com/brianashman/VeyraLabs
+My biggest project and first AI-Assisted project is a custom learning platform generated that uses real machines (optionally) to generate environments to solve real problems and learn new skills -> https://github.com/brianashman/VeyraLabs
 <!--
 ## ⚠️ Vulnerability Management Projects
 
