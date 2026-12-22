@@ -1,25 +1,63 @@
-# <a href="https://www.linkedin.com/in/brianashman/">Brian Ashman</a>'s IT, Cyber & SE Project Portfolio 🔐
+# [Brian Ashman](https://www.linkedin.com/in/brianashman/) | IT, Cybersecurity & Software Engineering 🔐
 
-I build projects across IT, Software Engineering, and Cybersecurity to solve real problems and grow my skill set.
+I build software and explore IT, cybersecurity, and systems engineering through hands-on projects.
 
-I am currently working on a project called SentinelFIM, which is a cross-platform .NET File Integrity Monitoring Solution ->  https://github.com/brianashman/SentinelFIM
+My work focuses on developing practical tools, solving technical problems, and expanding my understanding of software engineering and computer systems.
 
-I am also currently working on a project called Vyko, my own DSL Programming Language ->  [https://github.com/brianashman/vyko-lang](https://github.com/brianashman/vyko-lang)
+## 🚀 Featured Projects
 
-My biggest project and first AI-Assisted project is a custom learning platform generated that uses real machines (optionally) to generate environments to solve real problems and learn new skills -> https://github.com/brianashman/VeyraLabs
-<!--
-## ⚠️ Vulnerability Management Projects
+### 🛡️ SentinelFIM
+**Cross-Platform File Integrity Monitoring**
 
-- **[Vulnerability Management Program Implementation](https://github.com/brianashman/vunerability-management-program/blob/main/README.md)**
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/brianashman/programmatic-vulnerability-remediations)**
+A .NET-based file integrity monitoring solution designed to detect and report changes to monitored files and directories.
 
-## 🚨 Threat Hunting and Security Operations
+🔗 [View SentinelFIM](https://github.com/brianashman/SentinelFIM)
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/brianashman/threat-hunting-scenario-tor)**
+## ✦ V Suite
 
+**V Suite** is a collection of software projects and developer tools developed under [Vylera](https://github.com/vylera).
 
+The suite spans programming language development, reusable software components, and experimental cybersecurity learning tools.
 
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+### ⚙️ Vyko
+**Domain-Specific Programming Language**
+
+A personal programming language project focused on language design, parsing, interpretation, and compiler fundamentals.
+
+Vyko emphasizes hands-on learning and understanding the underlying implementation.
+
+🔗 [View Vyko](https://github.com/vylera/vyko-lang)
+
+### 🧩 Vyko SDK
+**Reusable .NET Development Library**
+
+A modular .NET SDK intended to provide reusable functionality across applications, including file integrity monitoring and other shared components.
+
+🔗 [View Vyko SDK](https://github.com/vylera/vyko-sdk)
+
+### 🧪 Veyra
+**Cybersecurity Simulation & Learning Tool**
+
+An AI-generated project focused on creating fictional IT and cybersecurity scenarios, synthetic security data, and practical learning materials.
+
+My involvement focuses on project direction, requirements, experimentation, and evaluating the generated implementation.
+
+🔗 [View Veyra](https://github.com/vylera/veyra)
+
+### 🏗️ Veyra Labs
+**Cybersecurity Learning Platform**
+
+A broader experimental learning platform intended to support practical cybersecurity education and simulated environments.
+
+Development is AI-assisted, with the goal of exploring realistic learning experiences and technical challenges.
+
+🔗 [View Veyra Labs](https://github.com/vylera/veyra-labs)
+
+## 🎯 Areas of Interest
+
+- Software Engineering & Developer Tooling
+- Cybersecurity Engineering
+- Programming Language Design
+- Systems Programming
+- IT Automation
+- Operating Systems
