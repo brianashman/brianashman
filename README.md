@@ -4,7 +4,7 @@ I build projects across IT, Software Engineering, and Cybersecurity to solve rea
 
 I am currently working on a project called SentinelFIM, which is a cross-platform .NET File Integrity Monitoring Solution ->  https://github.com/brianashman/SentinelFIM
 
-I am also currently working on a project called Praxis, my own DSL Programming Language. SDK in development ->  https://github.com/brianashman/praxis-sdk
+I am also currently working on a project called Vyko, my own DSL Programming Language ->  [https://github.com/brianashman/vyko-lang](https://github.com/brianashman/vyko-lang)
 <!--
 ## ⚠️ Vulnerability Management Projects
 
