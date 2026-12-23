@@ -1,15 +1,20 @@
-# [Brian Ashman](https://www.linkedin.com/in/brian-ashman-jr/) 🔐
+# [Brian Ashman](https://www.linkedin.com/in/brian-ashman-jr/)
 
 Software Engineering • Cybersecurity • Systems Programming
 
-### ✦ V Suite
+<h3>
+  V Suite
+  <a href="https://github.com/vylera">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="vylera-logo-dark.svg">
+      <img src="vylera-logo.svg" alt="Vylera" width="25" align="absmiddle">
+    </picture>
+  </a>
+</h3>
 
-<a href="https://github.com/vylera">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="vylera-logo-dark.svg">
-    <img src="vylera-logo.svg" alt="Vylera" width="72">
-  </picture>
-</a>
+
+
+
 
 Independent software projects developed under [Vylera](https://github.com/vylera).
 
