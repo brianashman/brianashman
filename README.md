@@ -18,4 +18,6 @@ Software Engineering • Cybersecurity • Systems Programming
 
 Independent software projects developed under [Vesona](https://github.com/vesona).
 
-**[Vyko Lang](https://github.com/vesona/vyko-lang)** · **[Vyko SDK](https://github.com/vesona/vyko-sdk)** · **[Veyra](https://github.com/vesona/veyra)** · **[Veyra Labs](https://github.com/vesona/veyra-labs)**
+**[Vyko Lang](https://github.com/vesona/vyko-lang)** · **[Vyko SDK](https://github.com/vesona/vyko-sdk)** · **[Veyra](https://github.com/vesona/veyra)** · **[Veyra Labs](https://github.com/vesona/veyra-labs)** · **[Viamere](https://github.com/vesona/viamere)**
+
+Website: [vesona.dev](https://vesona.dev)
