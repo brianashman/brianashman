@@ -4,10 +4,10 @@ Software Engineering • Cybersecurity • Systems Programming
 
 <h3>
   V Suite
-  <a href="https://github.com/vylera">
+  <a href="https://github.com/vesona">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="vylera-logo-dark.svg">
-      <img src="vylera-logo.svg" alt="Vylera" width="25" align="absmiddle">
+      <source media="(prefers-color-scheme: dark)" srcset="vesona-logo-dark.svg">
+      <img src="vesona-logo.svg" alt="Vesona" width="25" align="absmiddle">
     </picture>
   </a>
 </h3>
@@ -16,6 +16,6 @@ Software Engineering • Cybersecurity • Systems Programming
 
 
 
-Independent software projects developed under [Vylera](https://github.com/vylera).
+Independent software projects developed under [Vesona](https://github.com/vesona).
 
-**[Vyko Lang](https://github.com/vylera/vyko-lang)** · **[Vyko SDK](https://github.com/vylera/vyko-sdk)** · **[Veyra](https://github.com/vylera/veyra)** · **[Veyra Labs](https://github.com/vylera/veyra-labs)**
+**[Vyko Lang](https://github.com/vesona/vyko-lang)** · **[Vyko SDK](https://github.com/vesona/vyko-sdk)** · **[Veyra](https://github.com/vesona/veyra)** · **[Veyra Labs](https://github.com/vesona/veyra-labs)**
